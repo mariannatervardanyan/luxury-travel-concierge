@@ -1,1 +1,945 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ÉLITE | Luxury Travel Concierge</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+:root {
+    --navy: #14243A;
+    --navy-light: #243850;
+    --gold: #C5A46D;
+    --ivory: #F8F6F1;
+    --white: #FFFFFF;
+    --text: #555B63;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: var(--ivory);
+    color: var(--navy);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 88%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.section-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.gold-line {
+    width: 55px;
+    height: 1px;
+    background: var(--gold);
+    margin: 25px 0;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    padding: 25px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.18);
+}
+
+.navbar {
+    width: 88%;
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    letter-spacing: 5px;
+    color: white;
+    font-weight: 600;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-cta {
+    border: 1px solid var(--gold);
+    padding: 12px 22px;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 760px;
+    height: 100vh;
+    max-height: 950px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background:
+        linear-gradient(rgba(12,25,42,0.52), rgba(12,25,42,0.48)),
+        url('https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=2000&q=90') center/cover no-repeat;
+}
+
+.hero-content {
+    width: 88%;
+    max-width: 1250px;
+    margin: auto;
+    color: white;
+    padding-top: 70px;
+}
+
+.hero-label {
+    font-size: 10px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 8vw, 100px);
+    font-weight: 400;
+    line-height: 0.98;
+    max-width: 800px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 490px;
+    font-size: 13px;
+    font-weight: 300;
+    line-height: 2;
+    color: rgba(255,255,255,0.85);
+    margin: 30px 0 38px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 17px 34px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+.primary-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 35px;
+    left: 6%;
+    right: 6%;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about {
+    padding: 120px 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 90px;
+}
+
+.about-image {
+    height: 570px;
+    background:
+        url('https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1100&q=85') center/cover;
+    position: relative;
+}
+
+.about-image::after {
+    content: '';
+    position: absolute;
+    width: 85%;
+    height: 85%;
+    border: 1px solid var(--gold);
+    top: 25px;
+    left: 25px;
+    pointer-events: none;
+}
+
+.about-text p {
+    font-size: 12px;
+    line-height: 2.2;
+    color: var(--text);
+    margin-bottom: 20px;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 8px;
+    transition: color 0.3s;
+}
+
+.text-link:hover {
+    color: var(--gold);
+}
+
+
+/* =========================
+   SERVICES SECTION
+========================= */
+
+.services {
+    background: var(--navy);
+    padding: 115px 0;
+    color: white;
+    text-align: center;
+}
+
+.services .section-title {
+    color: white;
+}
+
+.services-intro {
+    max-width: 540px;
+    margin: 20px auto 65px;
+    color: rgba(255,255,255,0.65);
+    font-size: 12px;
+    line-height: 2;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: left;
+}
+
+.service-card {
+    padding: 45px 32px;
+    border: 1px solid rgba(197,164,109,0.25);
+    transition: all 0.35s ease;
+}
+
+.service-card:hover {
+    background: var(--navy-light);
+    border-color: var(--gold);
+    transform: translateY(-7px);
+}
+
+.service-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.service-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 11px;
+    line-height: 2;
+    color: rgba(255,255,255,0.6);
+}
+
+
+/* =========================
+   DESTINATIONS SECTION
+========================= */
+
+.destinations {
+    padding: 120px 0;
+}
+
+.destination-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 55px;
+    gap: 20px;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.destination-card {
+    position: relative;
+    height: 440px;
+    overflow: hidden;
+    background: #ddd;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.destination-card:hover img {
+    transform: scale(1.07);
+}
+
+.destination-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 40%, rgba(10,20,35,0.8));
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 30px;
+    color: white;
+}
+
+.destination-overlay span {
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--gold);
+}
+
+.destination-overlay h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 500;
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact {
+    padding: 110px 20px;
+    background:
+        linear-gradient(rgba(15,30,49,0.82), rgba(15,30,49,0.88)),
+        url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1800&q=85') center/cover;
+    text-align: center;
+    color: white;
+}
+
+.contact .section-title {
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact p {
+    max-width: 490px;
+    margin: 25px auto 35px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.7);
+    line-height: 2;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #101E30;
+    color: white;
+    padding: 40px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    letter-spacing: 4px;
+}
+
+.footer-copy {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.5);
+}
+
+.footer-socials {
+    display: flex;
+    gap: 22px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.footer-socials a:hover {
+    color: var(--gold);
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .about-grid {
+        gap: 40px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .destination-card:last-child {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .container,
+    .navbar,
+    .hero-content {
+        width: 90%;
+    }
+
+    header {
+        padding: 20px 0;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        gap: 0;
+    }
+
+    .nav-links a:not(.nav-cta) {
+        display: none;
+    }
+
+    .nav-cta {
+        padding: 10px 13px;
+        font-size: 9px !important;
+    }
+
+    .hero {
+        min-height: 720px;
+        height: 90vh;
+    }
+
+    .hero h1 {
+        font-size: 59px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .hero-bottom {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .about {
+        padding: 80px 0;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .about-image {
+        height: 380px;
+    }
+
+    .services {
+        padding: 85px 0;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-heading {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .destinations {
+        padding: 85px 0;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card,
+    .destination-card:last-child {
+        height: 370px;
+        grid-column: auto;
+    }
+
+    .contact {
+        padding: 85px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-socials {
+        justify-content: center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header>
+    <nav class="navbar">
+
+        <a href="#" class="logo">ÉLITE<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#contact" class="nav-cta">Let's Travel</a>
+        </div>
+
+    </nav>
+</header>
+
+
+<!-- =========================
+     HERO SECTION
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-label">
+            The Art of Exceptional Travel
+        </div>
+
+        <h1>
+            Travel Beyond<br>
+            <span>Ordinary.</span>
+        </h1>
+
+        <p class="hero-description">
+            Discover a world of extraordinary experiences.
+            From private escapes to unforgettable journeys,
+            we make every detail effortlessly exceptional.
+        </p>
+
+        <a href="#contact" class="primary-button">
+            Begin Your Journey →
+        </a>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>Curated Experiences</span>
+        <span>Worldwide Luxury Travel</span>
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT SECTION
+========================= -->
+
+<section class="about" id="about">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-image"></div>
+
+            <div class="about-text">
+
+                <div class="section-label">
+                    About ÉLITE
+                </div>
+
+                <h2 class="section-title">
+                    Your World.<br>
+                    Our Expertise.
+                </h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+                    We believe the finest journeys are more than
+                    destinations. They are extraordinary moments,
+                    meaningful connections, and experiences that
+                    stay with you forever.
+                </p>
+
+                <p>
+                    ÉLITE is a luxury travel concierge dedicated
+                    to creating personalized journeys for those
+                    who expect nothing less than exceptional.
+                </p>
+
+                <p>
+                    From the first conversation to your return
+                    home, every detail is thoughtfully curated
+                    around you.
+                </p>
+
+                <a href="#contact" class="text-link">
+                    Discover Our Philosophy →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SERVICES SECTION
+========================= -->
+
+<section class="services" id="services">
+
+    <div class="container">
+
+        <div class="section-label">
+            The ÉLITE Experience
+        </div>
+
+        <h2 class="section-title">
+            Exceptional By Design.
+        </h2>
+
+        <p class="services-intro">
+            Every journey is unique. Our personalized services
+            ensure your travel experience is effortless,
+            exclusive, and entirely yours.
+        </p>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <div class="service-number">01</div>
+                <h3>Tailored Journeys</h3>
+                <p>
+                    Bespoke itineraries designed around your
+                    lifestyle, preferences, and travel dreams.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">02</div>
+                <h3>Luxury Stays</h3>
+                <p>
+                    Access to exceptional hotels, private villas,
+                    and exclusive accommodation worldwide.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">03</div>
+                <h3>Private Experiences</h3>
+                <p>
+                    Exclusive excursions, private guides,
+                    yacht charters, and unforgettable adventures.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">04</div>
+                <h3>Travel Management</h3>
+                <p>
+                    Seamless flight arrangements, transfers,
+                    reservations, and every essential detail.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">05</div>
+                <h3>24/7 Concierge</h3>
+                <p>
+                    Dedicated assistance and personalized
+                    support throughout your journey.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">06</div>
+                <h3>Special Occasions</h3>
+                <p>
+                    Celebrate life's most meaningful moments
+                    with extraordinary destination experiences.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     DESTINATIONS SECTION
+========================= -->
+
+<section class="destinations" id="destinations">
+
+    <div class="container">
+
+        <div class="destination-heading">
+
+            <div>
+                <div class="section-label">
+                    Explore The Extraordinary
+                </div>
+
+                <h2 class="section-title">
+                    The World, Curated.
+                </h2>
+            </div>
+
+            <a href="#contact" class="text-link">
+                Plan Your Escape →
+            </a>
+
+        </div>
+
+        <div class="destination-grid">
+
+            <div class="destination-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=85"
+                    alt="Luxury Mediterranean destination">
+
+                <div class="destination-overlay">
+                    <span>Mediterranean</span>
+                    <h3>Amalfi Coast</h3>
+                </div>
+
+            </div>
+
+            <div class="destination-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85"
+                    alt="Maldives luxury beach destination">
+
+                <div class="destination-overlay">
+                    <span>Indian Ocean</span>
+                    <h3>Maldives</h3>
+                </div>
+
+            </div>
+
+            <div class="destination-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=900&q=85"
+                    alt="Paris luxury travel destination">
+
+                <div class="destination-overlay">
+                    <span>European Escape</span>
+                    <h3>Paris</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT / CTA SECTION
+========================= -->
+
+<section class="contact" id="contact">
+
+    <div class="section-label">
+        Your Journey Starts Here
+    </div>
+
+    <h2 class="section-title">
+        The Extraordinary Is<br>
+        Just A Conversation Away.
+    </h2>
+
+    <p>
+        Tell us about your next destination.
+        Together, let's create a journey that is
+        as unique as you are.
+    </p>
+
+    <a href="mailto:concierge@example.com"
+       class="primary-button">
+        Contact Our Concierge →
+    </a>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-content">
+
+            <div class="footer-logo">
+                ÉLITE.
+            </div>
+
+            <div class="footer-copy">
+                © 2026 ÉLITE LUXURY TRAVEL. ALL RIGHTS RESERVED.
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://instagram.com/" target="_blank">INSTAGRAM</a>
+                <a href="mailto:concierge@example.com">EMAIL</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
